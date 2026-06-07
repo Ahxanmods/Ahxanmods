@@ -2,7 +2,7 @@
 
 This repository now includes a simple GitHub Pages site that links to:
 
-- https://linktr.ee/Ahxanmods.in
+- https://ahxanmods-game-hub--tecnicalrexo.replit.app/
 
 ### Deployment
 
